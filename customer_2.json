@@ -1,0 +1,118 @@
+{
+  "accountId": "ACCT-992101",
+  "customer": {
+    "customerId": "CUST-45590",
+    "name": {
+      "first": "John",
+      "last": "D"
+    },
+    "email": "John@example.com",
+    "phone": "+1-412-555-4470",
+    "address": {
+      "street": "129 Green Hill Court",
+      "city": "Pittsburgh",
+      "state": "PA",
+      "postalCode": "15222",
+      "country": "USA"
+    }
+  },
+  "services": [
+    {
+      "serviceId": "SRV-7001",
+      "serviceName": "Premium Health & Wellness App",
+      "subscriptionDate": "2023-11-04T07:50:00Z",
+      "status": "active",
+      "plan": {
+        "planId": "PLAN-HW3",
+        "planName": "Wellness Premium Plus",
+        "price": 12.49,
+        "billingCycle": "monthly"
+      },
+      "renewalDate": "2025-11-04T07:50:00Z"
+    },
+    {
+      "serviceId": "SRV-9550",
+      "serviceName": "Pet Insurance Coverage",
+      "subscriptionDate": "2024-09-14T11:40:00Z",
+      "status": "active",
+      "plan": {
+        "planId": "PLAN-PI1",
+        "planName": "Pet Basic Coverage",
+        "price": 29.99,
+        "billingCycle": "monthly"
+      },
+      "renewalDate": "2025-12-14T11:40:00Z"
+    }
+  ],
+  "transactions": [
+    {
+      "transactionId": "TXN-33045",
+      "date": "2025-12-14T12:00:00Z",
+      "amount": 29.99,
+      "currency": "USD",
+      "type": "payment",
+      "method": "credit_card",
+      "status": "completed",
+      "relatedServiceId": "SRV-9550"
+    },
+    {
+      "transactionId": "TXN-32788",
+      "date": "2025-11-04T08:00:00Z",
+      "amount": 12.49,
+      "currency": "USD",
+      "type": "payment",
+      "method": "paypal",
+      "status": "completed"
+    },
+    {
+      "transactionId": "TXN-32110",
+      "date": "2025-10-04T08:00:00Z",
+      "amount": 12.49,
+      "currency": "USD",
+      "type": "refund",
+      "method": "credit_card",
+      "status": "completed",
+      "relatedServiceId": "SRV-7001",
+      "notes": "Refund issued due to app login issue."
+    }
+  ],
+  "restrictions": [
+    {
+      "restrictionId": "RST-500",
+      "type": "payment_verification",
+      "description": "System flagged multiple failed auto-pay attempts.",
+      "startDate": "2025-11-22T00:00:00Z",
+      "endDate": "2025-11-24T00:00:00Z",
+      "isActive": false
+    },
+    {
+      "restrictionId": "RST-501",
+      "type": "policy_review",
+      "description": "Pet insurance undergoing policy document reassessment.",
+      "startDate": "2025-12-10T00:00:00Z",
+      "endDate": null,
+      "isActive": true
+    }
+  ],
+  "serviceInterruptions": [
+    {
+      "interruptionId": "INT-4402",
+      "serviceId": "SRV-7001",
+      "startTime": "2025-09-14T02:00:00Z",
+      "endTime": "2025-09-14T04:20:00Z",
+      "reason": "Mobile app backend outage.",
+      "status": "resolved"
+    },
+    {
+      "interruptionId": "INT-4403",
+      "serviceId": "SRV-9550",
+      "startTime": "2025-12-20T15:00:00Z",
+      "endTime": null,
+      "reason": "Third-party claims processing system downtime.",
+      "status": "ongoing"
+    }
+  ],
+  "accountStatus": "not active",
+  "createdAt": "2023-11-04T07:50:00Z",
+  "updatedAt": "2025-12-14T12:15:00Z"
+}

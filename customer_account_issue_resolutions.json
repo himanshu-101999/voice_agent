@@ -1,0 +1,372 @@
+{
+  "issueResolutions": [
+    {
+      "category": "Billing & Payments",
+      "issues": [
+        {
+          "issue": "Duplicate or incorrect charges",
+          "resolutionSteps": [
+            "Verify the customer's billing history",
+            "Identify duplicate or erroneous transactions",
+            "Initiate a refund if necessary",
+            "Notify the customer of resolution via email or phone",
+            "Update internal billing records"
+          ]
+        },
+        {
+          "issue": "Failed or declined automatic payment",
+          "resolutionSteps": [
+            "Confirm the payment method on file",
+            "Check for insufficient funds or card expiration",
+            "Assist the customer in updating payment details",
+            "Retry the payment",
+            "Confirm payment success to the customer"
+          ]
+        },
+        {
+          "issue": "Refund not received after cancellation",
+          "resolutionSteps": [
+            "Verify the refund request date and transaction",
+            "Check internal refund processing status",
+            "Initiate or escalate the refund if pending",
+            "Provide expected timeline to the customer",
+            "Confirm completion of the refund"
+          ]
+        },
+        {
+          "issue": "Unexpected fees or incorrect invoice total",
+          "resolutionSteps": [
+            "Review the billing statement for discrepancies",
+            "Identify and correct any errors",
+            "Explain the corrected charges to the customer",
+            "Provide revised invoice or receipt",
+            "Document the resolution in account notes"
+          ]
+        },
+        {
+          "issue": "Billing address mismatch or payment update needed",
+          "resolutionSteps": [
+            "Verify the customer's current billing address",
+            "Update address in the account system",
+            "Ensure correct billing cycle and payments",
+            "Confirm updates with the customer"
+          ]
+        },
+        {
+          "issue": "Subscription renewed unexpectedly",
+          "resolutionSteps": [
+            "Verify subscription renewal date and terms",
+            "Confirm if auto-renewal was enabled",
+            "Offer prorated refund if appropriate",
+            "Explain renewal policy and future options",
+            "Document resolution"
+          ]
+        },
+        {
+          "issue": "Request for bill breakdown or copy",
+          "resolutionSteps": [
+            "Retrieve customer's invoice history",
+            "Provide detailed breakdown",
+            "Send invoice copy via preferred communication channel",
+            "Explain charges if necessary",
+            "Record the transaction in the CRM"
+          ]
+        },
+        {
+          "issue": "Credit balance not applied",
+          "resolutionSteps": [
+            "Verify credit balance in system",
+            "Apply credit to upcoming invoice",
+            "Confirm adjustment with the customer",
+            "Document credit application"
+          ]
+        },
+        {
+          "issue": "Change payment method",
+          "resolutionSteps": [
+            "Verify customer's identity",
+            "Update payment method in system",
+            "Test new payment method if possible",
+            "Confirm with customer"
+          ]
+        },
+        {
+          "issue": "Late fee dispute",
+          "resolutionSteps": [
+            "Check payment due dates and transaction history",
+            "Determine validity of late fee",
+            "Adjust fee if appropriate",
+            "Inform customer of resolution",
+            "Update account notes"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Account Access & Credentials",
+      "issues": [
+        {
+          "issue": "Forgot password or cannot log in",
+          "resolutionSteps": [
+            "Verify customer's identity",
+            "Send password reset link or guide customer through reset",
+            "Ensure they can log in successfully",
+            "Advise on creating a strong password",
+            "Document the support call"
+          ]
+        },
+        {
+          "issue": "Two-factor authentication not working",
+          "resolutionSteps": [
+            "Confirm the device or method used for 2FA",
+            "Troubleshoot issues with code delivery",
+            "Reset 2FA settings if required",
+            "Guide customer through reactivation",
+            "Test login to confirm resolution"
+          ]
+        },
+        {
+          "issue": "Account locked after failed attempts",
+          "resolutionSteps": [
+            "Verify customer identity",
+            "Unlock account in system",
+            "Advise on secure password creation",
+            "Confirm access",
+            "Document the event"
+          ]
+        },
+        {
+          "issue": "Outdated or inaccessible email",
+          "resolutionSteps": [
+            "Verify customer's identity",
+            "Update email in account settings",
+            "Ensure communication is properly routed",
+            "Send test email to confirm delivery",
+            "Document change"
+          ]
+        },
+        {
+          "issue": "Unauthorized login attempt",
+          "resolutionSteps": [
+            "Verify account activity logs",
+            "Secure the account by resetting password",
+            "Notify customer of suspicious activity",
+            "Enable additional security measures",
+            "Document incident"
+          ]
+        },
+        {
+          "issue": "Duplicate or missing username",
+          "resolutionSteps": [
+            "Verify account information",
+            "Correct or merge accounts if needed",
+            "Confirm customer can access account",
+            "Update account records"
+          ]
+        },
+        {
+          "issue": "Expired password reset link",
+          "resolutionSteps": [
+            "Send a new password reset link",
+            "Confirm successful login",
+            "Document support interaction"
+          ]
+        },
+        {
+          "issue": "Access revoked after plan or payment issue",
+          "resolutionSteps": [
+            "Verify payment or plan status",
+            "Resolve payment issues or adjust plan",
+            "Restore account access",
+            "Inform customer and confirm access"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Subscription & P lan Management",
+      "issues": [
+        {
+          "issue": "Upgrade or downgrade service plan",
+          "resolutionSteps": [
+            "Review available plans and features",
+            "Verify customer's eligibility",
+            "Update subscription plan in system",
+            "Confirm change with customer",
+            "Document update"
+          ]
+        },
+        {
+          "issue": "Unclear plan benefits or features",
+          "resolutionSteps": [
+            "Provide detailed plan summary",
+            "Clarify usage limits and benefits",
+            "Offer additional resources if necessary",
+            "Document discussion"
+          ]
+        },
+        {
+          "issue": "Request to cancel subscription",
+          "resolutionSteps": [
+            "Confirm identity",
+            "Process cancellation per company policy",
+            "Verify remaining billing or refund obligations",
+            "Confirm cancellation with customer",
+            "Document action"
+          ]
+        },
+        {
+          "issue": "Trial expired without notice",
+          "resolutionSteps": [
+            "Verify trial expiration date",
+            "Check if auto-renewal applied",
+            "Offer extension or credit if applicable",
+            "Inform customer",
+            "Update records"
+          ]
+        },
+        {
+          "issue": "Promo code not applied",
+          "resolutionSteps": [
+            "Verify promo code validity",
+            "Apply discount manually if eligible",
+            "Confirm total with customer",
+            "Document action"
+          ]
+        },
+        {
+          "issue": "Transfer service to new address",
+          "resolutionSteps": [
+            "Confirm service availability at new location",
+            "Update account and schedule transfer",
+            "Inform customer of timeline",
+            "Document the request"
+          ]
+        },
+        {
+          "issue": "Missing bundle services",
+          "resolutionSteps": [
+            "Verify active services and bundle configuration",
+            "Apply missing services",
+            "Confirm with customer",
+            "Update records"
+          ]
+        },
+        {
+          "issue": "Pause subscription temporarily",
+          "resolutionSteps": [
+            "Check eligibility for pause",
+            "Apply temporary suspension",
+            "Confirm end date and conditions",
+            "Notify customer",
+            "Document request"
+          ]
+        },
+        {
+          "issue": "Contract renewal or termination questions",
+          "resolutionSteps": [
+            "Review contract terms",
+            "Explain renewal and termination conditions",
+            "Provide documentation to customer",
+            "Document discussion"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Service Performance or Technical Issues",
+      "issues": [
+        {
+          "issue": "Service interruption or outage",
+          "resolutionSteps": [
+            "Check system status or outage reports",
+            "Inform customer of estimated resolution time",
+            "Escalate to technical team if needed",
+            "Notify customer when service restored",
+            "Document incident"
+          ]
+        },
+        {
+          "issue": "Slow performance or buffering",
+          "resolutionSteps": [
+            "Check service performance and bandwidth usage",
+            "Guide customer through troubleshooting steps",
+            "Escalate technical issue if unresolved",
+            "Confirm resolution with customer",
+            "Document call"
+          ]
+        },
+        {
+          "issue": "Device connection issues",
+          "resolutionSteps": [
+            "Confirm device compatibility",
+            "Guide through device setup or reboot",
+            "Check network connectivity",
+            "Escalate if unresolved",
+            "Document troubleshooting steps"
+          ]
+        },
+        {
+          "issue": "Equipment malfunction",
+          "resolutionSteps": [
+            "Identify faulty equipment",
+            "Schedule replacement or repair",
+            "Confirm customer received new equipment",
+            "Test device functionality",
+            "Document resolution"
+          ]
+        },
+        {
+          "issue": "App or portal errors",
+          "resolutionSteps": [
+            "Verify app or portal version",
+            "Guide customer through troubleshooting or reinstall",
+            "Check backend system for issues",
+            "Confirm functionality restored",
+            "Document issue"
+          ]
+        },
+        {
+          "issue": "Failed software update",
+          "resolutionSteps": [
+            "Check device and app versions",
+            "Guide customer to retry update",
+            "Escalate if persistent",
+            "Confirm update completion",
+            "Document issue"
+          ]
+        },
+        {
+          "issue": "Incorrect data usage readings",
+          "resolutionSteps": [
+            "Verify customer's account usage history",
+            "Check for system reporting errors",
+            "Correct readings if necessary",
+            "Explain usage to customer",
+            "Document action"
+          ]
+        },
+        {
+          "issue": "Cannot access premium content",
+          "resolutionSteps": [
+            "Verify customer's subscription status",
+            "Check content access permissions",
+            "Resolve technical issues",
+            "Confirm content access with customer",
+            "Document resolution"
+          ]
+        },
+        {
+          "issue": "Technical setup or troubleshooting help",
+          "resolutionSteps": [
+            "Guide customer step-by-step",
+            "Verify connectivity and device functionality",
+            "Escalate if complex issue",
+            "Confirm successful setup",
+            "Document support session"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "accountId": "ACCT-443920",
+  "customer": {
+    "customerId": "CUST-78321",
+    "name": {
+      "first": "Mason",
+      "last": "Clark"
+    },
+    "email": "mason.clark@example.com",
+    "phone": "+1-209-555-6611",
+    "address": {
+      "street": "743 Silver Pine Avenue",
+      "city": "Fresno",
+      "state": "CA",
+      "postalCode": "93722",
+      "country": "USA"
+    }
+  },
+  "services": [
+    {
+      "serviceId": "SRV-3104",
+      "serviceName": "Water Purifier Subscription",
+      "subscriptionDate": "2024-01-11T08:30:00Z",
+      "status": "active",
+      "plan": {
+        "planId": "PLAN-WP1",
+        "planName": "Purifier Essential Plan",
+        "price": 14.99,
+        "billingCycle": "monthly"
+      },
+      "renewalDate": "2025-12-11T08:30:00Z"
+    },
+    {
+      "serviceId": "SRV-5288",
+      "serviceName": "Annual Appliance Warranty",
+      "subscriptionDate": "2024-06-19T15:20:00Z",
+      "status": "active",
+      "plan": {
+        "planId": "PLAN-AW2",
+        "planName": "Home Appliance Full Warranty",
+        "price": 89.00,
+        "billingCycle": "yearly"
+      },
+      "renewalDate": "2025-06-19T15:20:00Z"
+    }
+  ],
+  "transactions": [
+    {
+      "transactionId": "TXN-88102",
+      "date": "2025-12-11T09:00:00Z",
+      "amount": 14.99,
+      "currency": "USD",
+      "type": "payment",
+      "method": "credit_card",
+      "status": "completed",
+      "relatedServiceId": "SRV-3104",
+      "notes": "Regular monthly payment."
+    },
+    {
+      "transactionId": "TXN-87211",
+      "date": "2025-06-19T16:00:00Z",
+      "amount": 89.00,
+      "currency": "USD",
+      "type": "payment",
+      "method": "debit_card",
+      "status": "completed",
+      "relatedServiceId": "SRV-5288"
+    },
+    {
+      "transactionId": "TXN-86144",
+      "date": "2025-10-11T09:30:00Z",
+      "amount": 14.99,
+      "currency": "USD",
+      "type": "payment",
+      "method": "paypal",
+      "status": "completed"
+    }
+  ],
+  "restrictions": [
+    {
+      "restrictionId": "RST-144",
+      "type": "documentation_pending",
+      "description": "Customer needs to upload proof of appliance purchase for warranty validation.",
+      "startDate": "2025-10-20T00:00:00Z",
+      "endDate": null,
+      "isActive": true
+    }
+  ],
+  "serviceInterruptions": [
+    {
+      "interruptionId": "INT-9101",
+      "serviceId": "SRV-3104",
+      "startTime": "2025-08-03T11:00:00Z",
+      "endTime": "2025-08-03T13:45:00Z",
+      "reason": "Filter system server outage.",
+      "status": "resolved"
+    }
+  ],
+  "accountStatus": "dective",
+  "createdAt": "2024-01-11T08:30:00Z",
+  "updatedAt": "2025-12-11T09:15:00Z"
+}

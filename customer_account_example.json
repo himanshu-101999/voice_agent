@@ -1,0 +1,131 @@
+{
+  "accountId": "ACCT-932847",
+  "customer": {
+    "customerId": "CUST-00482",
+    "name": {
+      "first": "Jordan",
+      "last": "Reyes"
+    },
+    "email": "jordan.reyes@example.com",
+    "phone": "+1-415-555-0148",
+    "address": {
+      "street": "4520 Market Street",
+      "city": "San Francisco",
+      "state": "CA",
+      "postalCode": "94103",
+      "country": "USA"
+    }
+  },
+  "services": [
+    {
+      "serviceId": "SRV-1001",
+      "serviceName": "Home Internet 1Gbps",
+      "subscriptionDate": "2023-11-15T09:00:00Z",
+      "status": "active",
+      "plan": {
+        "planId": "PLAN-GB1",
+        "planName": "Gigabit Home Internet",
+        "price": 79.99,
+        "billingCycle": "monthly"
+      },
+      "renewalDate": "2025-11-15T09:00:00Z"
+    },
+    {
+      "serviceId": "SRV-2030",
+      "serviceName": "Streaming Plus",
+      "subscriptionDate": "2024-03-02T15:30:00Z",
+      "status": "active",
+      "plan": {
+        "planId": "PLAN-SP2",
+        "planName": "Streaming Premium Plan",
+        "price": 19.99,
+        "billingCycle": "monthly"
+      },
+      "renewalDate": "2025-10-15T15:30:00Z"
+    }
+  ],
+  "transactions": [
+    {
+      "transactionId": "TXN-94501",
+      "date": "2025-09-15T10:12:00Z",
+      "amount": 99.98,
+      "currency": "USD",
+      "type": "payment",
+      "method": "credit_card",
+      "status": "completed",
+      "relatedServiceId": "SRV-1001",
+      "notes": "September combined billing for both services."
+    },
+    {
+      "transactionId": "TXN-94120",
+      "date": "2025-08-15T10:15:00Z",
+      "amount": 99.98,
+      "currency": "USD",
+      "type": "payment",
+      "method": "credit_card",
+      "status": "completed",
+      "relatedServiceId": "SRV-1001"
+    },
+    {
+      "transactionId": "TXN-93877",
+      "date": "2025-07-15T09:55:00Z",
+      "amount": 79.99,
+      "currency": "USD",
+      "type": "payment",
+      "method": "bank_transfer",
+      "status": "completed",
+      "relatedServiceId": "SRV-1001",
+      "notes": "July Home Internet payment."
+    },
+    {
+      "transactionId": "TXN-93601",
+      "date": "2025-06-20T12:42:00Z",
+      "amount": 19.99,
+      "currency": "USD",
+      "type": "refund",
+      "method": "credit_card",
+      "status": "completed",
+      "relatedServiceId": "SRV-2030",
+      "notes": "Refund for downtime credit."
+    }
+  ],
+  "restrictions": [
+    {
+      "restrictionId": "RST-101",
+      "type": "billing_hold",
+      "description": "Temporary hold due to late payment in April 2025. Cleared automatically once paid.",
+      "startDate": "2025-04-15T00:00:00Z",
+      "endDate": "2025-04-25T00:00:00Z",
+      "isActive": false
+    },
+    {
+      "restrictionId": "RST-202",
+      "type": "usage_limit",
+      "description": "Data cap of 1TB/month applies to Home Internet plan.",
+      "startDate": "2024-01-01T00:00:00Z",
+      "endDate": null,
+      "isActive": true
+    }
+  ],
+  "serviceInterruptions": [
+    {
+      "interruptionId": "INT-301",
+      "serviceId": "SRV-1001",
+      "startTime": "2025-06-15T05:00:00Z",
+      "endTime": "2025-06-15T08:45:00Z",
+      "reason": "Scheduled maintenance in the local area.",
+      "status": "resolved"
+    },
+    {
+      "interruptionId": "INT-302",
+      "serviceId": "SRV-2030",
+      "startTime": "2025-10-03T18:00:00Z",
+      "endTime": null,
+      "reason": "Ongoing CDN outage impacting video streaming performance.",
+      "status": "ongoing"
+    }
+  ],
+  "accountStatus": "active",
+  "createdAt": "2023-11-15T09:00:00Z",
+  "updatedAt": "2025-10-06T14:00:00Z"
+}
